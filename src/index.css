@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Quicksand", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-bunny-pink: #FF69B4;
+  --color-bunny-blue: #4FC3F7;
+  --color-bunny-yellow: #FFF176;
+  --color-bunny-yellow-dark: #FBC02D;
+  --color-bunny-green: #81C784;
+  --color-bunny-orange: #FFB74D;
+  --color-bunny-purple: #BA68C8;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-gray-800 bg-white;
+  }
+}
